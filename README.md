@@ -1,1 +1,1 @@
-# Bear-and-Steady-Gene.algo
+# Bear-and-Steady-Gene.algo The program finds the smallest substring in a gene sequence that can be replaced to make the gene “steady,” meaning it has equal numbers of A, C, G, and T. It uses a sliding window technique to efficiently check each possible substring and returns the minimum length needed to balance the gene.
